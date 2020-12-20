@@ -1,1 +1,1 @@
-[PDF Manual](files/manual_demo5.pdf "PDF Manual")
+[User Manual](https://github.com/rtklibexplorer/RTKLIB/blob/demo5/doc/manual_2.4.2.pdf)
